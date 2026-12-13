@@ -1,12 +1,21 @@
 # Installation
 
-The Python side is one package, `mcp-ltspice-qucs`, which ships all
-three servers (`mcp-ltspice`, `mcp-qucs-s`, `mcp-rf-analysis`) and the
-shared `rf_mcp_common` module.
+The Python side is one package,
+[`mcp-ltspice-qucs`](https://pypi.org/project/mcp-ltspice-qucs/), which
+ships the four 0.6.2 modules and the three server commands:
+
+| Module | Command | Role |
+| --- | --- | --- |
+| `rf_mcp_common` | — | Shared envelope, Touchstone I/O, E-series snap |
+| `mcp_ltspice` | `mcp-ltspice` | LTspice + ngspice MCP server |
+| `mcp_qucs_s` | `mcp-qucs-s` | Qucs-S + Xyce MCP server |
+| `mcp_rf_analysis` | `mcp-rf-analysis` | Simulator-agnostic RF analysis MCP server |
 
 ```bash
 pip install mcp-ltspice-qucs
 ```
+
+The four modules are not published as separate PyPI projects.
 
 For development, `uv sync` in a checkout installs the package in editable
 mode along with the dev tools.
