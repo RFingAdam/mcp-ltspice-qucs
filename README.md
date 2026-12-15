@@ -5,6 +5,7 @@
 <br/>
 
 [![CI](https://github.com/RFingAdam/mcp-ltspice-qucs/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/RFingAdam/mcp-ltspice-qucs/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/mcp-ltspice-qucs.svg)](https://pypi.org/project/mcp-ltspice-qucs/)
 [![License](https://img.shields.io/badge/License-AGPL--3.0-1E40AF.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB.svg)](https://www.python.org/downloads/)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
@@ -243,6 +244,19 @@ or jump to a sibling:</sub>
 | **Lab gear**                | [copper-mountain-vna-mcp](https://github.com/RFingAdam/copper-mountain-vna-mcp) |
 
 ---
+
+## Releasing
+
+1. Bump `version` in the root `pyproject.toml`, move `[Unreleased]` notes in
+   `CHANGELOG.md`, and merge to `main`.
+2. Push tag `v<version>` on that commit (for example `v0.6.2`).
+3. The `Release` workflow runs `release-validation.yml`, builds one sdist and
+   one wheel, then publishes `mcp-ltspice-qucs` to PyPI through trusted publishing
+   (`pypi` environment, workflow `release.yml`).
+
+The four modules (`rf_mcp_common`, `mcp_ltspice`, `mcp_qucs_s`,
+`mcp_rf_analysis`) ship in that one distribution. See
+[`CONTRIBUTING.md`](CONTRIBUTING.md#releases) for the full checklist.
 
 ## Contributing
 

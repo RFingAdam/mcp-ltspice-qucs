@@ -9,7 +9,11 @@ with one version.
 
 ## [Unreleased]
 
-Nothing yet.
+### Added
+
+- PyPI install docs and version badges for the four modules shipped by
+  `mcp-ltspice-qucs` (`rf_mcp_common`, `mcp_ltspice`, `mcp_qucs_s`,
+  `mcp_rf_analysis`), plus a short Releasing section.
 
 ## [0.6.2]: 2026-11-02
 

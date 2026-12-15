@@ -1,5 +1,7 @@
 # mcp-rf-analysis
 
+[![PyPI](https://img.shields.io/pypi/v/mcp-ltspice-qucs.svg)](https://pypi.org/project/mcp-ltspice-qucs/)
+
 Simulator-agnostic MCP server. Consumes Touchstone files from any
 source: LTspice, Qucs-S, CST, ADS, or VNA measurements, and exposes
 RF domain knowledge that's the same regardless of where the S-parameters
@@ -8,6 +10,15 @@ came from.
 Part of the [mcp-ltspice-qucs](https://github.com/RFingAdam/mcp-ltspice-qucs) suite.
 The server exposes 35 primary tools, including `probe_backend` for an
 executable known-answer check of the numerical stack.
+
+## Install
+
+```bash
+pip install mcp-ltspice-qucs
+```
+
+That puts the `mcp-rf-analysis` command on your `PATH`. The module is not
+published as a separate PyPI project.
 
 ## Tool catalog
 

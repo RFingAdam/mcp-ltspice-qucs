@@ -1,8 +1,20 @@
 # rf-mcp-common
 
+[![PyPI](https://img.shields.io/pypi/v/mcp-ltspice-qucs.svg)](https://pypi.org/project/mcp-ltspice-qucs/)
+
 Shared contracts for the [mcp-ltspice-qucs](https://github.com/RFingAdam/mcp-ltspice-qucs) suite. Tiny
-package that the three MCP servers depend on so the cross-tool interop
+module that the three MCP servers depend on so the cross-tool interop
 surface is defined exactly once.
+
+## Install
+
+This module ships in the `mcp-ltspice-qucs` distribution:
+
+```bash
+pip install mcp-ltspice-qucs
+```
+
+Then `import rf_mcp_common`. It is not published as a separate PyPI project.
 
 ## What's here
 

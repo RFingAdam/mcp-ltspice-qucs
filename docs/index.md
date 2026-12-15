@@ -43,6 +43,13 @@ with 99% yield**; vendor parasitics are not applied in that calculation.
 ## Quickstart
 
 ```bash
+pip install mcp-ltspice-qucs
+```
+
+That installs `mcp-ltspice`, `mcp-qucs-s`, and `mcp-rf-analysis`. To run
+the examples or work on the code, use a checkout:
+
+```bash
 git clone https://github.com/RFingAdam/mcp-ltspice-qucs
 cd mcp-ltspice-qucs
 uv sync

@@ -43,7 +43,12 @@ uv run pytest -q
 
 ## Layout
 
-The repo is a uv workspace with four packages under `packages/`:
+The source for the four modules lives under `packages/`. One PyPI package,
+`mcp-ltspice-qucs`, ships all of them:
+
+```bash
+pip install mcp-ltspice-qucs
+```
 
 - `rf-mcp-common`: shared envelope, Touchstone I/O, E-series snap, logging
 - `mcp-ltspice`: LTspice + ngspice runner, filter synthesis, spec eval

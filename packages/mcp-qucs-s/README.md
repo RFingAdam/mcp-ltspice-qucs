@@ -1,10 +1,21 @@
 # mcp-qucs-s
 
+[![PyPI](https://img.shields.io/pypi/v/mcp-ltspice-qucs.svg)](https://pypi.org/project/mcp-ltspice-qucs/)
+
 MCP server exposing **Qucs-S** for RF-specific simulation that LTspice
 handles poorly: native S-parameter analysis, harmonic balance,
 distributed-element synthesis.
 
 Part of the [mcp-ltspice-qucs](https://github.com/RFingAdam/mcp-ltspice-qucs) suite.
+
+## Install
+
+```bash
+pip install mcp-ltspice-qucs
+```
+
+That puts the `mcp-qucs-s` command on your `PATH`. The module is not
+published as a separate PyPI project.
 
 ## Tools
 

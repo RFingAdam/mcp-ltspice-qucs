@@ -1,8 +1,19 @@
 # mcp-ltspice
 
+[![PyPI](https://img.shields.io/pypi/v/mcp-ltspice-qucs.svg)](https://pypi.org/project/mcp-ltspice-qucs/)
+
 MCP server exposing **LTspice** (and **ngspice** as a fallback) for
 RF filter synthesis, SMPS-EMC pre-compliance, and analog active-filter
 design. Part of the [mcp-ltspice-qucs](https://github.com/RFingAdam/mcp-ltspice-qucs) suite.
+
+## Install
+
+```bash
+pip install mcp-ltspice-qucs
+```
+
+That puts the `mcp-ltspice` command on your `PATH`. The module is not
+published as a separate PyPI project.
 
 This is the largest of the three servers: 76 primary tools plus 59
 deprecated categorised aliases
